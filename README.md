@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `notary` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # notary
 
 **Inbound webhooks verified by signature — a spoofed event proven blocked both ways in CI.**
